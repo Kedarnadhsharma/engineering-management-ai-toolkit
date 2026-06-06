@@ -335,6 +335,8 @@ Measures meeting load per person, scans Slack for after-hours message activity, 
 | `mcp__atlassian__searchJiraIssuesUsingJql` | Ticket load per person, sprint assignments |
 | `mcp__slack__slack_post` | Deliver health dashboard to you |
 
+![Team Health Dashboard — sample output](docs/screenshots/team-health-screenshot.png)
+
 ---
 
 #### `/people:ai-motivation-scan` — Weekly Engagement Drift Detector
@@ -377,6 +379,8 @@ Scans the week's standup and Slack for shipped work, resolved blockers, and cros
 | `mcp__slack__slack_search` | Find positive feedback and cross-team help moments |
 | `mcp__atlassian__searchJiraIssuesUsingJql` | Identify closed high-value tickets |
 | `mcp__slack__slack_post` | Deliver recognition drafts to you |
+
+![Recognition Nudge — sample output](docs/screenshots/recognition-nudge-screenshot.png)
 
 ---
 
