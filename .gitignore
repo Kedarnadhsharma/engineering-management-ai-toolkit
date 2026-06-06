@@ -1,5 +1,6 @@
-# Generated HTML output files
-**/*.html
+# Generated HTML output files (exclude run outputs but keep demo files)
+.claude/**/*.html
+!docs/**/*.html
 
 # Legacy skill guide files
 em-daily-skills-guide-generic.md

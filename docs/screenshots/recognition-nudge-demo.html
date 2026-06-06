@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recognition Nudge — Demo</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #1e293b; padding: 24px; max-width: 860px; }
+  h1 { font-size: 1.4rem; font-weight: 700; margin-bottom: 4px; }
+  .meta { font-size: 0.82rem; color: #64748b; margin-bottom: 24px; }
+  .section-title { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #94a3b8; margin: 24px 0 12px; }
+  .win-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; margin-bottom: 14px; border-left: 4px solid #6366f1; }
+  .win-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .win-name { font-weight: 700; font-size: 1rem; }
+  .win-handle { font-size: 0.8rem; color: #64748b; margin-top: 2px; }
+  .win-what { font-size: 0.88rem; color: #334155; margin-bottom: 10px; line-height: 1.5; }
+  .evidence { font-size: 0.78rem; background: #f1f5f9; border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; color: #475569; }
+  .evidence strong { color: #1e293b; }
+  .draft-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #6366f1; margin-bottom: 6px; }
+  .draft { background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 12px 14px; font-size: 0.85rem; color: #1e1b4b; line-height: 1.6; font-style: italic; position: relative; }
+  .copy-hint { font-size: 0.7rem; color: #818cf8; margin-top: 6px; }
+  .post-to { font-size: 0.78rem; color: #64748b; margin-top: 8px; }
+  .post-to strong { color: #334155; }
+  .gap-card { background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px; padding: 16px; margin-bottom: 14px; border-left: 4px solid #f59e0b; }
+  .gap-card h3 { font-size: 0.82rem; font-weight: 700; color: #92400e; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .gap-person { font-weight: 600; font-size: 0.92rem; margin-bottom: 4px; }
+  .gap-note { font-size: 0.83rem; color: #78350f; line-height: 1.5; }
+  .already-card { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 14px; margin-bottom: 14px; }
+  .already-card h3 { font-size: 0.78rem; font-weight: 700; color: #14532d; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .already-card p { font-size: 0.83rem; color: #166534; }
+  .notice { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 8px; padding: 12px 14px; font-size: 0.8rem; color: #0c4a6e; margin-bottom: 20px; line-height: 1.5; }
+  hr { border: none; border-top: 1px solid #e2e8f0; margin: 24px 0; }
+</style>
+</head>
+<body>
+
+<h1>Recognition Nudge</h1>
+<div class="meta">Week of 02–06 June 2026 &nbsp;·&nbsp; Platform Engineering &nbsp;·&nbsp; Generated 06-06-2026</div>
+
+<div class="notice">
+  <strong>Data note:</strong> No dedicated recognition channel configured — cannot check who has gone longest without public recognition. Add a recognition channel (e.g. <code>#team-wins</code>) to CLAUDE.md to enable gap tracking. Jira "Done this week" returned empty due to sprint rollover; wins sourced from Slack MR and delivery signals across 4 channels.
+</div>
+
+<div class="section-title">This Week's Unacknowledged Wins</div>
+
+<!-- WIN 1 -->
+<div class="win-card">
+  <div class="win-header">
+    <div>
+      <div class="win-name">Sasha Williams</div>
+      <div class="win-handle">@swilliams</div>
+    </div>
+  </div>
+  <div class="win-what">
+    Submitted <strong>5 MRs in one week</strong> across two features — 4 bug fixes in the metrics pipeline (MR !19296, !19294, !19197, !19277) and the data pipeline feature flag loader (MR !19348). All 5 got reviewed and approved within the week. This is the highest individual MR throughput on the team this sprint, delivered cleanly during the pre-code-freeze crunch period.
+  </div>
+  <div class="evidence">
+    <strong>Evidence:</strong> #platform-metrics (Jun 3 — 4 bug fix MRs), #platform-data-pipeline (Jun 3 — MR !19348 approved by @lead same day). Zero standup noise — just shipped quietly.
+  </div>
+  <div class="draft-label">Ready-to-post draft</div>
+  <div class="draft">
+    "Shoutout to @swilliams for an exceptional week — 5 MRs shipped across the metrics pipeline and data pipeline, all reviewed and merged. That's the kind of sustained, clean delivery that moves the needle when it matters most. Thank you for the consistency heading into Alpha code freeze. 🙌"
+  </div>
+  <div class="copy-hint">Personalize the emoji or add a specific ticket reference before posting.</div>
+  <div class="post-to"><strong>Post to:</strong> #platform-eng-team (or your recognition channel once configured)</div>
+</div>
+
+<!-- WIN 2 -->
+<div class="win-card">
+  <div class="win-header">
+    <div>
+      <div class="win-name">Jordan Singh</div>
+      <div class="win-handle">@jsingh</div>
+    </div>
+  </div>
+  <div class="win-what">
+    While unwell this week, submitted <strong>2 MRs for the Maintenance Window feature</strong> (ENG-4904, ENG-5024), proactively shared a telemetry dashboard that others weren't aware of, and contributed UX slide content for the Alpha GTM deck. He posted his sick day this morning — but the MRs and contributions came in earlier this week regardless.
+  </div>
+  <div class="evidence">
+    <strong>Evidence:</strong> #platform-features-alpha (Jun 2 — MR !19351 for ENG-4904, MR !19350 for ENG-5024), same channel Jun 5 — telemetry dashboard link surfaced proactively. Sick today Jun 6.
+  </div>
+  <div class="draft-label">Ready-to-post draft</div>
+  <div class="draft">
+    "Big shoutout to @jsingh — two MRs merged on Maintenance Window this week (ENG-4904 and ENG-5024), GTM deck contributions, and he even surfaced a telemetry dashboard the team wasn't fully using. All of this while not feeling 100%. Get well soon, and thank you for the great work this week. 💪"
+  </div>
+  <div class="copy-hint">You may want to hold this until Monday when he's back — posting recognition while someone is on a sick day lands better when they can see it.</div>
+  <div class="post-to"><strong>Post to:</strong> #platform-eng-team or #platform-features-alpha</div>
+</div>
+
+<!-- WIN 3 -->
+<div class="win-card">
+  <div class="win-header">
+    <div>
+      <div class="win-name">Ben Verma &amp; Maya Kim</div>
+      <div class="win-handle">@bverma &amp; @mkim</div>
+    </div>
+  </div>
+  <div class="win-what">
+    Running <strong>parallel PSR pipelines for the data pipeline split feature today</strong> — @bverma and @mkim are executing the KV Store and Data Service stacks in parallel to accelerate game day coverage. This was specifically arranged to double throughput before code freeze. They're doing this independently, which is a meaningful step up in ownership for both.
+  </div>
+  <div class="evidence">
+    <strong>Evidence:</strong> #platform-data-pipeline (Jun 6) — both shared PSR pipeline links: @bverma (pipeline 37439408), @mkim (pipeline 37438321). Lead confirmed they're on track.
+  </div>
+  <div class="draft-label">Ready-to-post draft</div>
+  <div class="draft">
+    "Great work by @bverma and @mkim today — running parallel PSR pipelines for the data pipeline split to compress our gameday timeline before Alpha. Taking on this level of independent execution is exactly the growth we want to see. Thank you both. 🚀"
+  </div>
+  <div class="post-to"><strong>Post to:</strong> #platform-data-pipeline or #platform-eng-team</div>
+</div>
+
+<hr>
+
+<!-- RECOGNITION GAP -->
+<div class="gap-card">
+  <h3>⚠ Recognition Gap</h3>
+  <div class="gap-person">No recognition channel configured</div>
+  <div class="gap-note">
+    Cannot determine who has gone longest without public recognition — no recognition channel is set in CLAUDE.md.<br><br>
+    <strong>Immediate action:</strong> Based on this week's data, the following team members have <em>no visible Slack wins</em> surfaced this week and should be considered for a private acknowledgment in a 1:1 even if nothing public is ready:<br><br>
+    • <strong>@mpatel (Morgan)</strong> — low channel visibility this week; stale tickets flagged in health check<br>
+    • <strong>@lbose (Lena)</strong> — no signal in any channel this sprint<br>
+    • <strong>@rhassan (Ryan)</strong> — E2E automation work is progressing but getting no public acknowledgment<br><br>
+    <strong>Fix:</strong> Create <code>#team-wins</code> in Slack and add it to CLAUDE.md under Channels — this skill will then track recognition gaps automatically each week.
+  </div>
+</div>
+
+<!-- ALREADY ACKNOWLEDGED -->
+<div class="already-card">
+  <h3>✅ Already Acknowledged This Week</h3>
+  <p>No recognition channel to check — cannot confirm what has already been posted publicly. Once a recognition channel is configured in CLAUDE.md, this section will populate automatically.</p>
+</div>
+
+<hr>
+<div class="meta" style="font-size:0.75rem; color:#94a3b8;">
+  Generated by /people:ai-recognition-nudge · 06-06-2026 · Sources: platform-eng-team, platform-features-alpha, platform-metrics, platform-data-pipeline · Jira: sprint rollover, MR signals used as proxy
+</div>
+
+</body>
+</html>

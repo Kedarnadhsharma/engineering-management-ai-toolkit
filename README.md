@@ -1,12 +1,4 @@
-# EM Skills — Engineering Management AI Toolkit
-
-Claude Code slash commands for engineering managers. Covers the full EM operating loop: daily focus, team health, 1:1s, performance reviews, recognition, and technical delivery.
-
-All skills auto-load `CLAUDE.md` for team configuration — no need to re-enter team members, Jira board, or Slack channels each time.
-
-> "Most engineering managers don't lack judgment — they lack clean, timely signal."
-
-Without tooling, an Engineering Manager spends 20–30 minutes every morning acting as a **human ETL pipeline**: manually pulling data from Slack, Jira, GitLab, and observability tools just to answer the question *"what is the state of my team right now?"* That time belongs to coaching, unblocking, and deciding. The skills in this toolkit reclaim it.
+# Engineering Management AI Toolkit - EM Skills 
 
 ---
 
@@ -19,6 +11,32 @@ Most EMs rely on memory and gut feel for the things that matter most: who's burn
 This toolkit exists to close that gap — not by replacing judgment, but by doing the signal collection so you don't have to. Each skill is a specific question an EM needs to answer regularly, automated into a single command that reads the real sources (Slack, Jira, calendar) and produces an actionable brief.
 
 The goal is to give back the time that reactive work consumes — so the energy you do spend on your team is focused, deliberate, and informed.
+
+---
+
+## EM Skills — Engineering Management AI Toolkit
+
+Claude Code slash commands for engineering managers. Covers the full EM operating loop: daily focus, team health, 1:1s, performance reviews, recognition, and technical delivery.
+
+All skills auto-load `CLAUDE.md` for team configuration — no need to re-enter team members, Jira board, or Slack channels each time.
+
+> "Most engineering managers don't lack judgment — they lack clean, timely signal."
+
+Without tooling, an Engineering Manager spends 20–30 minutes every morning acting as a **human ETL pipeline**: manually pulling data from Slack, Jira, GitLab, and observability tools just to answer the question *"what is the state of my team right now?"* That time belongs to coaching, unblocking, and deciding. The skills in this toolkit reclaim it.
+
+---
+
+## Screenshots
+
+### `/people:ai-team-health` — Team Health Dashboard
+Green / Amber / Red per engineer, ticket load, after-hours signals, and manager action prompts — all in one view.
+
+![Team Health Dashboard](docs/screenshots/team-health-screenshot.png)
+
+### `/people:ai-recognition-nudge` — Recognition Nudge
+Unacknowledged wins surfaced from Slack and Jira, with ready-to-post draft messages per engineer.
+
+![Recognition Nudge](docs/screenshots/recognition-nudge-screenshot.png)
 
 ---
 
