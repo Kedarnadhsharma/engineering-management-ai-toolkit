@@ -1,0 +1,10 @@
+# Generated HTML output files
+**/*.html
+
+# Legacy skill guide files
+em-daily-skills-guide-generic.md
+em-daily-skills-guide.md
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
