@@ -619,7 +619,7 @@ claude -p "/run-daily" runs in your project directory
         ↓
 CLAUDE.md loaded, MCP tools execute (Slack + Jira + Outlook)
         ↓
-Results DM'd to @ktadikonda in Slack (channel D090NTBCPV0)
+Results DM'd to the manager on Slack
 HTML report saved to .claude/commands/
 ```
 
@@ -627,7 +627,7 @@ HTML report saved to .claude/commands/
 
 **Step 1 — Test the command manually first:**
 ```bash
-cd /Users/ktadikon/projects/claude-code/engineering-management
+cd /your/path/to/engineering-management-ai-toolkit
 claude -p "/run-daily"
 ```
 Confirm results arrive in your Slack DM before scheduling.
@@ -644,17 +644,17 @@ All times are UTC. IST = UTC+5:30, PST = UTC-7.
 ```cron
 # EM Skills — automated briefings
 # Daily brief: weekdays 8:45 AM IST (3:15 AM UTC)
-15 3 * * 1-5 cd /Users/ktadikon/projects/claude-code/engineering-management && claude -p "/run-daily" >> /tmp/em-daily.log 2>&1
+15 3 * * 1-5 cd /your/path/to/engineering-management-ai-toolkit && claude -p "/run-daily" >> /tmp/em-daily.log 2>&1
 
 # Weekly report: every Friday 4:30 PM IST (11:00 AM UTC)
-0 11 * * 5 cd /Users/ktadikon/projects/claude-code/engineering-management && claude -p "/run-weekly" >> /tmp/em-weekly.log 2>&1
+0 11 * * 5 cd /your/path/to/engineering-management-ai-toolkit && claude -p "/run-weekly" >> /tmp/em-weekly.log 2>&1
 
 # Sprint health: alternating Fridays 5:00 PM IST (11:30 AM UTC)
 # Run manually for now — toggle by uncommenting on sprint-end weeks
-# 30 11 * * 5 cd /Users/ktadikon/projects/claude-code/engineering-management && claude -p "/run-biweekly" >> /tmp/em-sprint.log 2>&1
+# 30 11 * * 5 cd /your/path/to/engineering-management-ai-toolkit && claude -p "/run-biweekly" >> /tmp/em-sprint.log 2>&1
 
 # Monthly: first Monday of month 9:00 AM IST (3:30 AM UTC)
-30 3 * * 1 [ "$(date +\%d)" -le 7 ] && cd /Users/ktadikon/projects/claude-code/engineering-management && claude -p "/run-monthly" >> /tmp/em-monthly.log 2>&1
+30 3 * * 1 [ "$(date +\%d)" -le 7 ] && cd /your/path/to/engineering-management-ai-toolkit && claude -p "/run-monthly" >> /tmp/em-monthly.log 2>&1
 ```
 
 **Step 4 — Save and verify:**
@@ -673,7 +673,7 @@ tail -50 /tmp/em-weekly.log
 Any skill can be triggered at any time without opening the IDE:
 
 ```bash
-cd /Users/ktadikon/projects/claude-code/engineering-management
+cd /your/path/to/engineering-management-ai-toolkit
 
 claude -p "/run-daily"                      # full morning brief
 claude -p "/run-weekly"                     # full Friday report
